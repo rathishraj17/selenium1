@@ -1,0 +1,40 @@
+Q.No: 1: Why we cannot automate CAPTCHA using selenium?
+CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart) is specifically designed to prevent automation.
+It detects whether the user is a human or a bot.
+Uses techniques like:
+Distorted text recognition
+Image selection
+Behavioral analysis (mouse movement, timing)
+
+Q.No: 2: Write a program to open Opera browser 
+package assignmentSele;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.opera.OperaDriver;
+
+public class Assign1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		WebDriver driver = new OperaDriver();
+		driver.get("https://www.google.com");
+		driver.manage().window().maximize();
+
+	}
+
+}
+
+
+Q.No: 3: What is the difference between driver.quit() and driver.close()
+
+driver.clsoe() = Closes current browser window
+driver.quit() = Closes all browser windows
+
+Q.No: 4: Explain about WebDriver driver = new ChromeDriver(). Why we assign the Object of chrome driver to webdriver reference? 
+
+WebDriver - Interface (reference type)
+ChromeDriver - Class (implementation of WebDriver)
+driver - Reference variable
+new ChromeDriver() - Object creation
+
+
